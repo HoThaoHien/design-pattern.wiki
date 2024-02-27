@@ -1,4 +1,4 @@
-Let's dive into a more detailed example of the Factory pattern using Java code. I'll provide an extended version of the previous example, along with explanations on how to use it in practice.
+Let's dive into a more detailed example of the Factory pattern using Java code. 
 
 ### Factory Pattern Example in Java
 
