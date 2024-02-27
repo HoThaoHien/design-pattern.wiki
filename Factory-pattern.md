@@ -92,7 +92,7 @@ Suppose we're building a simple drawing application that allows users to create 
    Draw a square
    ```
 
-### Real-World Usage:
+### Real-World Usage
 
 In a real-world scenario, you might use the Factory pattern in the following ways:
 
